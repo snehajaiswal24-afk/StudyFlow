@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback – StudyFlow</title>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Style.css">
+    <style>
+        /* Extra fix agar CSS load na ho toh button dikhe */
+        .submit-container {
+            margin-top: 25px;
+            width: 100%;
+        }
+        .feedback-btn {
+            width: 100% !important;
+            padding: 15px !important;
+            font-size: 18px !important;
+            background: #d97706 !important; /* Chai Orange color */
+            color: white !important;
+            border-radius: 12px !important;
+            cursor: pointer;
+            border: none;
+            font-weight: bold;
+            display: block !important; /* Force visibility */
+        }
+    </style>
+</head>
+<body>
+
+<div class="wrap">
+    <header>
+        <div class="logo" onclick="window.location.href='index.html'" style="cursor:pointer">
+            <div class="logo-icon">📚</div>
+            <div class="logo-text">Study<span>Flow</span></div>
+        </div>
+        <div class="header-right">
+            <a href="dashboard.html" class="nav-link">Dashboard</a>
+            <a href="index.html" class="nav-link">Logout</a>
+        </div>
+    </header>
+
+    <div class="form-card">
+        <div class="form-title">💬 <span>Feedback Form</span></div>
+        <p style="color: var(--text-dim); margin-bottom: 20px;">We would love to hear your thoughts!</p>
+
+        <div class="field">
+            <label>Full Name</label>
+            <input type="text" id="fname" placeholder="Enter your name">
+        </div>
+
+        <div class="field">
+            <label>Email Address</label>
+            <input type="email" id="femail" placeholder="Enter your email">
+        </div>
+
+        <div class="field">
+            <label>Your Message</label>
+            <textarea id="fmsg" placeholder="What can we improve?" rows="5"></textarea>
+        </div>
+
+        <div class="submit-container">
+            <button class="feedback-btn" onclick="submitFeedback()">Submit Feedback</button>
+        </div>
+
+        <div class="error-msg" id="feedError">⚠ Please fill all fields.</div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

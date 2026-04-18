@@ -1,0 +1,169 @@
+/* ── PETAL & DUSK – PINTEREST AESTHETIC THEME ── */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap');
+
+:root {
+    /* LIGHT MODE - DUSKY PINK & SAND */
+    --bg: #ecdcd4;           
+    --surface: #f5e6e0;      
+    --accent: #a67362;       
+    --text-main: #4a342e;    
+    --text-dim: #8c736c;
+    --border: #dcc4bb;
+    --shadow: 0 10px 30px rgba(166, 115, 98, 0.15);
+    --font-sexy: 'Cormorant Garamond', serif;
+    --font-clean: 'Plus Jakarta Sans', sans-serif;
+}
+
+/* DARK MODE OVERRIDES - DEEPEST DUSKY PINK */
+body.dark {
+  --bg: #1a0f0e;           /* Deepest Black-Rose */
+  --surface: #261715;      /* Darkest Petal */
+  --accent: #d4a59a;       /* Pastel Dusty Rose */
+  --text-main: #f5e6e0;    /* Soft Creamy Pink */
+  --text-dim: #a68b84;
+  --border: #3d2622;
+  --shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+* {
+  margin: 0; padding: 0;
+  box-sizing: border-box;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text-main);
+  transition: all 0.4s ease;
+  min-height: 100vh;
+}
+
+/* ── AESTHETIC HEADER ── */
+header {
+  background: var(--surface);
+  padding: 25px 40px;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  backdrop-filter: blur(10px);
+}
+
+.logo {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--accent);
+  letter-spacing: -0.5px;
+}
+
+/* ── CAPSULE BUTTONS ── */
+button, .add-btn, .feedback-btn {
+  background: var(--accent);
+  color: var(--bg);
+  border: none;
+  padding: 12px 28px;
+  border-radius: 50px; /* Pinterest Capsule Style */
+  font-weight: 600;
+  font-size: 14px;
+  text-transform: lowercase; /* Aesthetic Touch */
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: var(--shadow);
+}
+
+button:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.1);
+}
+
+/* ── INPUTS ── */
+input, select, textarea {
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  padding: 15px;
+  border-radius: 15px;
+  color: var(--text-main);
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 4px rgba(166, 115, 98, 0.1);
+}
+
+/* ── CARDS ── */
+.form-card {
+  background: var(--surface);
+  padding: 40px;
+  border-radius: 30px;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  margin: 20px auto;
+  max-width: 800px;
+}
+
+.form-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 32px;
+  text-align: center;
+  margin-bottom: 30px;
+  color: var(--text-main);
+}
+
+/* ── STATS & CHARTS ── */
+.stat-box {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 20px;
+  text-align: center;
+}
+
+.stat-box span {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 35px;
+  color: var(--accent);
+}
+
+/* ── TASK LIST ── */
+li {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 20px;
+  margin-bottom: 15px;
+  transition: 0.3s;
+}
+
+li:hover {
+  border-color: var(--accent);
+  transform: scale(1.02);
+}
+/* ── PINTERESTY ADD-ONS (Put this at the bottom) ── */
+.chart-wrapper {
+    width: 100%;
+    max-width: 320px; /* Chart size perfect karne ke liye */
+    margin: 20px auto;
+    padding: 15px;
+    background: var(--surface);
+    border-radius: 25px;
+    box-shadow: var(--shadow);
+}
+
+.form-title, .logo, .stat-box b, .logo-text {
+    font-family: var(--font-sexy) !important;
+    color: var(--accent) !important;
+    text-transform: capitalize;
+}
+
+body, input, button, .nav-link {
+    font-family: var(--font-clean) !important;
+}
+
+/* Isse chart control mein rahega */
+canvas#myChart {
+    max-height: 250px !important; 
+}

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StudyFlow Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- CHART -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+<body>
+
+<div class="wrap">
+
+<header>
+  <div class="logo" onclick="window.location.href='index.html'" style="cursor:pointer">
+    📚 StudyFlow
+  </div>
+
+  <div class="header-right">
+    <span id="welcomeUser"></span>
+    <button id="toggleMode">🌙</button>
+    <button onclick="logoutUser()">Logout</button>
+  </div>
+</header>
+
+<!-- STATS -->
+<div>
+  <div class="stats-container">
+  <div class="stat-box">Total: <span id="total">0</span></div>
+  <div class="stat-box">Done: <span id="completed">0</span></div>
+  <div class="stat-box">Pending: <span id="pending">0</span></div>
+</div>
+
+<!-- GRAPH -->
+<div class="chart-wrapper">
+    <canvas id="myChart"></canvas>
+</div>
+
+<!-- ADD TASK -->
+<input id="subject" placeholder="Subject">
+<input id="task" placeholder="Task">
+<input type="date" id="date">
+
+<select id="priority">
+  <option>Low</option>
+  <option>Medium</option>
+  <option>High</option>
+</select>
+
+<button onclick="addTask()">Add</button>
+
+<!-- SEARCH -->
+<input id="searchInput" placeholder="Search..." oninput="renderTasks()">
+
+<!-- TASK LIST -->
+<ul id="taskList"></ul>
+
+</div>
+
+<div id="toast"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
